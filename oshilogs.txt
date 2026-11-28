@@ -12,37 +12,41 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Alana =====
-[1]Alana       |13:26:15 | 27-11-2026| login OK @alanazerica | score=3560 rank=2184
-[1]Alana       |13:26:15 | 27-11-2026| serverTime=2026-11-27T13:26:14.000Z local=2026-11-27T13:26:15.046Z
+[1]Alana       |12:40:09 | 28-11-2026| login OK @alanazerica | score=3590 rank=2166
+[1]Alana       |12:40:09 | 28-11-2026| serverTime=2026-11-28T12:40:08.000Z local=2026-11-28T12:40:09.045Z
 --> [1]Alana menjalankan: Claim Daily
-[1]Alana       |13:26:16 | 27-11-2026| daily: OK +10 poin score=3570
---> [1]Alana menjalankan: Auto All Tasks (2 pending)
-[1]Alana       |13:26:18 | 27-11-2026| [1/2] 3f5ce0b6 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"3f5ce0b6-e578-4221-a695-7bfff1317585","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212627842799310 | proof=https://x.com/alanazerica/status/2126306308103994381
-[1]Alana       |13:26:18 | 27-11-2026| delay 10s...
-[1]Alana       |13:26:29 | 27-11-2026| [2/2] 4cdfafa2 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"3f5ce0b6-e578-4221-a695-7bfff1317585","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212627842799310 | proof=https://x.com/alanazerica/status/2126306386235617908
-[1]Alana       |13:26:29 | 27-11-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Alana       |13:26:30 | 27-11-2026| [1/1] 3f5ce0b6 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"3f5ce0b6-e578-4221-a695-7bfff1317585","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2126278427993100 | proof=https://x.com/alanazerica/status/2126306330695094465
+[1]Alana       |12:40:10 | 28-11-2026| daily: OK +10 poin score=3600
+--> [1]Alana menjalankan: Auto All Tasks (4 pending)
+[1]Alana       |12:40:12 | 28-11-2026| [1/4] 70909bab (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"70909bab-996b-42ee-825a-f40447539566","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212662549250170 | proof=https://x.com/alanazerica/status/2126656881127033332
+[1]Alana       |12:40:12 | 28-11-2026| delay 10s...
+[1]Alana       |12:40:24 | 28-11-2026| [2/4] 1d1eb12c (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"70909bab-996b-42ee-825a-f40447539566","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212662549250170 | proof=https://x.com/alanazerica/status/2126656965624242859
+[1]Alana       |12:40:24 | 28-11-2026| delay 10s...
+[1]Alana       |12:40:36 | 28-11-2026| [3/4] a0bc0e58 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"70909bab-996b-42ee-825a-f40447539566","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212662549250170 | proof=https://x.com/alanazerica/status/2126657246648345653
+[1]Alana       |12:40:36 | 28-11-2026| delay 10s...
+[1]Alana       |12:40:47 | 28-11-2026| [4/4] 3f5fb2d5 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"70909bab-996b-42ee-825a-f40447539566","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212662549250170 | proof=https://x.com/alanazerica/status/2126656968207101215
+[1]Alana       |12:40:47 | 28-11-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Alana       |12:40:49 | 28-11-2026| [1/1] 70909bab (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"70909bab-996b-42ee-825a-f40447539566","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2126625492501709 | proof=https://x.com/alanazerica/status/2126656966484487304
 --> [1]Alana menjalankan: Watch Anime
-[1]Alana       |13:26:31 | 27-11-2026| watch: semua video sudah completed
+[1]Alana       |12:40:49 | 28-11-2026| watch: semua video sudah completed
 --> [1]Alana menjalankan: Read Article
-[1]Alana       |13:26:32 | 27-11-2026| news: 35/35 artikel selesai dibaca
-[1]Alana       |13:26:32 | 27-11-2026| mint eligibility: {"userId":"1918733235850448896","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@alanazerica","status":"submitted","revision":"e9cc74fe-b870-4075-83c5-f06be8dadf
-[1]Alana       |13:26:32 | 27-11-2026| news: semua artikel sudah dibaca
+[1]Alana       |12:40:50 | 28-11-2026| news: 35/35 artikel selesai dibaca
+[1]Alana       |12:40:50 | 28-11-2026| mint eligibility: {"userId":"1918733235850448896","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@alanazerica","status":"submitted","revision":"e9cc74fe-b870-4075-83c5-f06be8dadf
+[1]Alana       |12:40:50 | 28-11-2026| news: semua artikel sudah dibaca
 --> [1]Alana menjalankan: Quiz Anime
 --> [1]Alana menjalankan: Music Missions (realtime, bisa lama!)
-[1]Alana       |13:26:33 | 27-11-2026| music: kedua misi sudah tercapai, stop
-[1]Alana       |13:26:34 | 27-11-2026| mission music-listens-10: sudah diklaim
-[1]Alana       |13:26:34 | 27-11-2026| mission music-minutes-30: sudah diklaim
-[1]Alana       |13:26:34 | 27-11-2026| mission anime-completed-3: sudah diklaim
+[1]Alana       |12:40:51 | 28-11-2026| music: kedua misi sudah tercapai, stop
+[1]Alana       |12:40:51 | 28-11-2026| mission music-listens-10: sudah diklaim
+[1]Alana       |12:40:51 | 28-11-2026| mission music-minutes-30: sudah diklaim
+[1]Alana       |12:40:51 | 28-11-2026| mission anime-completed-3: sudah diklaim
 --> [1]Alana menjalankan: Claim Missions
-[1]Alana       |13:26:34 | 27-11-2026| mission music-listens-10: sudah diklaim
-[1]Alana       |13:26:34 | 27-11-2026| mission music-minutes-30: sudah diklaim
-[1]Alana       |13:26:34 | 27-11-2026| mission anime-completed-3: sudah diklaim
+[1]Alana       |12:40:52 | 28-11-2026| mission music-listens-10: sudah diklaim
+[1]Alana       |12:40:52 | 28-11-2026| mission music-minutes-30: sudah diklaim
+[1]Alana       |12:40:52 | 28-11-2026| mission anime-completed-3: sudah diklaim
 --> [1]Alana menjalankan: Check Eligibility
 
 --- eligibility [1]Alana ---
-  @alanazerica | score=3560 rank=2184
-  tasks    [###############-----] 6/8
+  @alanazerica | score=3590 rank=2166
+  tasks    [#############-------] 7/11
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -53,17 +57,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Alana menjalankan: Read Manga
-[1]Alana       |13:26:36 | 27-11-2026| manga: 0/13 chapter belum completed
+[1]Alana       |12:40:54 | 28-11-2026| manga: 0/13 chapter belum completed
 --> [1]Alana menjalankan: Get Gift
-[1]Alana       |13:26:37 | 27-11-2026| gift: 3/12 belum diterima
-[1]Alana       |13:26:38 | 27-11-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Alana       |13:26:40 | 27-11-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Alana       |13:26:43 | 27-11-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Alana       |12:40:56 | 28-11-2026| gift: 3/12 belum diterima
+[1]Alana       |12:40:56 | 28-11-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Alana       |12:40:58 | 28-11-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Alana       |12:41:01 | 28-11-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Alana menjalankan: Setup Profile
-[1]Alana       |13:26:45 | 27-11-2026| profile: bio="https://x.com/alanazerica" fav=oshi rewardAt=1791829880
-[1]Alana       |13:26:45 | 27-11-2026| profile: bonus sudah diklaim, skip
+[1]Alana       |12:41:03 | 28-11-2026| profile: bio="https://x.com/alanazerica" fav=oshi rewardAt=1791829880
+[1]Alana       |12:41:03 | 28-11-2026| profile: bonus sudah diklaim, skip
 --> [1]Alana menjalankan: Bind Wallet
-[1]Alana       |13:26:46 | 27-11-2026| wallet: sudah terikat BGe2ZngfpM... (solana)
+[1]Alana       |12:41:04 | 28-11-2026| wallet: sudah terikat BGe2ZngfpM... (solana)
 
 == RINGKASAN ==
-- Alana: daily=claimed | tasks OK 3/3 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Alana: daily=claimed | tasks OK 5/5 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
